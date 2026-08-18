@@ -1,0 +1,6 @@
+<%-- Fragmento de menu (paso 3.26-3.27). Se marca "Create as a JSP Segment" en NetBeans. --%>
+<nav>
+    <ul>
+        <li><a href="ControladorMenu?opcion=peliculas">Peliculas</a></li>
+    </ul>
+</nav>
