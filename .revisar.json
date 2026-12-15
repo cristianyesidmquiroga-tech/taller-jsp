@@ -1,0 +1,7 @@
+{
+  "ignorar": {
+    "raiz": [
+      { "ruta": "build.xml", "motivo": "NetBeans y Ant lo buscan en la raiz del proyecto web (basedir=\".\" e importa nbproject/build-impl.xml)" }
+    ]
+  }
+}
